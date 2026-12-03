@@ -13,7 +13,7 @@ Ressources du cours d’analyse de données : supports de cours, diapositives, t
 
 - [Chapitre 4: Méthodes d'analyse statistique](slides/chapter4.pdf)
 
-- Chapitre 5: Méthodes analytiques avancées
+- [Chapitre 5: Méthodes analytiques avancées](slides/chapter5.pdf)
 
 ## Travaux pratiques
 
@@ -23,6 +23,6 @@ Ressources du cours d’analyse de données : supports de cours, diapositives, t
 
 - [TP3: Visualisation des données](TPs/tp3.pdf)
 
-- TP4: La régression linéaire
+- [TP4: La régression linéaire](TPs/tp4.pdf)
 
-- TP5: La classification automatique (Clustering)
+- [TP5: La classification automatique (Clustering)](TPs/tp5.pdf)
