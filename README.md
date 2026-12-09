@@ -15,7 +15,7 @@ Ressources du cours d’analyse de données : supports de cours, diapositives, t
 
 - [Chapitre 5: Méthodes analytiques avancées](slides/chapter5.pdf)
 
-- [Chapitre 5: Evaluation des algorithmes de clustering](slides/chapter6.pdf)
+- [Chapitre 6: Evaluation des algorithmes de clustering](slides/chapter6.pdf)
 
 - [K-Means Algorithm Demo](slides/K-means Algorithm.pdf)
 
