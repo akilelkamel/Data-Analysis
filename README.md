@@ -15,6 +15,12 @@ Ressources du cours d’analyse de données : supports de cours, diapositives, t
 
 - [Chapitre 5: Méthodes analytiques avancées](slides/chapter5.pdf)
 
+- [Chapitre 5: Evaluation des algorithmes de clustering](slides/chapter6.pdf)
+
+- [K-Means Algorithm Demo](slides/K-means Algorithm.pdf)
+
+
+
 ## Travaux pratiques
 
 - [TP 1 : Introduction à R et RStudio](TPs/tp1.pdf)
