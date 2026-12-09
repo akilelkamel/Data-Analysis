@@ -17,7 +17,7 @@ Ressources du cours d’analyse de données : supports de cours, diapositives, t
 
 - [Chapitre 6: Evaluation des algorithmes de clustering](slides/chapter6.pdf)
 
-- [K-Means Algorithm Demo](slides/K-means Algorithm.pdf)
+- [K-Means Algorithm Demo](slides/K-means-Algorithm.pdf)
 
 
 
